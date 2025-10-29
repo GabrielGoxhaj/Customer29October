@@ -1,0 +1,10 @@
+1) Realizzare un Front End, che sfrutti tutti e tre i componenti base del WEB: Html, CSS, JScript. E' possibile usare anche Bootstrap ma in collaborazione con CSS nativo NON in sostituzione.
+2) Il Front End, sarà così composto:
+	A) Pagina di Login (per ora va bene hardcoded e con credenziali fake)
+	B) Se il login è OK, devo avere la possibilità di scegliere tra due pagine/funzionalità:
+		a) Elenco Customer da Back End [Progetto DbFirst], fare attenzione all'ottimizzazione/paginazione.
+		b) L'elenco è "cliccabile", il click su un elemento della lista mi visualizza (da qualche parte), il
+		   dettaglio di quell'elemento
+	C) La seconda pagina fornisce un elenco sintetico [non sono richieste tutte le informazioni], dei prodotti.
+	   	a) Anche in questo caso la selezione di un prodotto dalla lista, visualizza il dettaglio completo.
+

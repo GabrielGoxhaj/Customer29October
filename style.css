@@ -1,0 +1,50 @@
+.login-wrapper {
+    border: 1px solid grey;
+    border-radius: 5px;
+    max-width: max-content;
+    padding: 3%;
+}
+
+.center-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    background-color: rgba(198, 198, 198, 0.496);
+}
+
+.betacom-logo-header {
+    max-height: 40px;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#clock {
+    font-size: large;
+    font-weight: bold;
+}
+
+.input-text {
+    width: 50%;
+    max-height: fit-content;
+}
+
+.input-label-wrapper {
+    display: flex;
+    justify-content: space-around;
+}
+
+.loginBtn:hover{
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+label{
+    min-width: 80px;
+}
